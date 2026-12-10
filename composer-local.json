@@ -5,14 +5,14 @@
   "require": {
     "greenpeace/planet4-child-theme-greece": "dev-main",
     "plugins/gravityformssurvey": "*",
-    "plugins/gravityformsstripe": "*",
     "plugins/gravityformssalesforce": "*",
     "wpackagist-plugin/zapier": "1.0.4",
     "wpackagist-plugin/moosend-email-marketing": "1.0.190"
   },
   "scripts": {
     "core:language": "wp language core install el;wp language core activate el",
+    "install:plugin-gf-stripe": "wp plugin install https://storage.googleapis.com/planet4-3rdparty-plugins/gravityformsstripe_6.0.3.zip --force --activate",
 
-    "site:custom": ["@core:language"]
+    "site:custom": ["@core:language", "@install:plugin-gf-stripe"]
   }
 }
