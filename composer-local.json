@@ -11,8 +11,8 @@
   },
   "scripts": {
     "core:language": "wp language core install el;wp language core activate el",
-    "install:plugin-gf": "wp plugin install https://storage.googleapis.com/planet4-3rdparty-plugins/gravityforms_3.0.1.zip --force --activate",
+    "install:plugin-gf": "wp plugin install https://storage.googleapis.com/planet4-3rdparty-plugins/gravityforms_3.2.3.1.zip --activate",
 
-    "site:custom": ["@core:language", "plugin-gf"]
+    "site:custom": ["@core:language", "@install:plugin-gf"]
   }
 }
