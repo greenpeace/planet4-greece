@@ -11,8 +11,7 @@
   },
   "scripts": {
     "core:language": "wp language core install el;wp language core activate el",
-    "install:plugin-gf-stripe": "wp plugin install https://storage.googleapis.com/planet4-3rdparty-plugins/gravityformsstripe_6.0.3.zip --force --activate",
 
-    "site:custom": ["@core:language", "@install:plugin-gf-stripe"]
+    "site:custom": ["@core:language"]
   }
 }
